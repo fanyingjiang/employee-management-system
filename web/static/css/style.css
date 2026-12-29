@@ -1,0 +1,96 @@
+/* === 全局 === */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "PingFang SC","Microsoft YaHei",sans-serif; color: #222; background: #f4f6f8; }
+h2,h3 { margin: 0 0 12px; }
+a { color: #1976d2; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* === 顶部导航 === */
+.navbar {
+    display: flex; gap: 20px; align-items: center; flex-wrap: wrap;
+    background: #1565c0; color: #fff; padding: 12px 24px;
+}
+.navbar .brand { font-weight: 600; font-size: 15px; margin-right: auto; }
+.navbar a { color: #e3f2fd; font-size: 14px; white-space: nowrap; }
+.navbar a:hover { color: #fff; text-decoration: none; }
+.navbar span { font-size: 14px; white-space: nowrap; }
+
+/* === 容器 === */
+.container { max-width: 1100px; margin: 24px auto; padding: 0 20px; }
+
+/* === 卡片 === */
+.card {
+    background: #fff; border-radius: 8px; padding: 20px 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08); margin-bottom: 16px;
+}
+.card h3 { color: #1565c0; }
+/* 表单卡片整体居中，避免只占左侧、右侧大片留白 */
+.form-card { max-width: 600px; margin-left: auto; margin-right: auto; }
+
+/* === 提示 === */
+.alert { padding: 10px 14px; border-radius: 6px; margin-bottom: 12px; font-size: 14px; }
+.alert.error { background: #ffebee; color: #b71c1c; border-left: 4px solid #e53935; }
+.alert.success { background: #e8f5e9; color: #1b5e20; border-left: 4px solid #43a047; }
+.alert.warn { background: #fff8e1; color: #bf360c; border-left: 4px solid #fb8c00; }
+
+/* === 表单 === */
+label { display: block; margin: 10px 0 4px; font-size: 14px; color: #555; }
+input[type="text"],input[type="password"],input[type="number"],input[type="date"],select {
+    width: 100%; padding: 8px 10px; font-size: 14px;
+    border: 1px solid #cfd8dc; border-radius: 4px; background: #fafafa;
+}
+input:focus,select:focus { outline: none; border-color: #1976d2; background: #fff; }
+.form-actions { margin-top: 18px; display: flex; gap: 10px; }
+
+/* === 按钮 === */
+.btn {
+    display: inline-block; padding: 7px 14px; border-radius: 4px;
+    background: #eceff1; color: #263238; font-size: 14px; border: none; cursor: pointer;
+}
+.btn:hover { background: #cfd8dc; text-decoration: none; }
+.btn-primary { background: #1976d2; color: #fff; }
+.btn-primary:hover { background: #1565c0; }
+.btn-danger { background: #e53935; color: #fff; }
+.btn-danger:hover { background: #c62828; }
+.btn-sm { padding: 3px 8px; font-size: 12px; }
+
+/* === 表格 === */
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 6px; overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+th,td { padding: 10px 12px; border-bottom: 1px solid #eceff1; font-size: 14px; }
+th { background: #e3f2fd; text-align: left; font-weight: 500; color: #0d47a1; }
+tbody tr:hover { background: #f5f9ff; }
+.center { text-align: center; color: #90a4ae; padding: 24px; }
+.actions { white-space: nowrap; }
+.inline { display: inline-block; }
+
+.detail-table th { width: 140px; background: #f5f7fa; }
+
+/* === 统计卡片 === */
+.cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(140px,1fr)); gap: 12px; margin-bottom: 18px; }
+.card.mini { padding: 12px 16px; text-align: center; }
+.card.mini h4 { margin: 0; font-size: 13px; color: #546e7a; font-weight: 500; }
+.card.mini p { margin: 6px 0 0; font-size: 22px; font-weight: 600; color: #0d47a1; }
+
+/* === 状态标签 === */
+.tag { padding: 2px 8px; border-radius: 10px; font-size: 12px; }
+.tag.probation { background: #fff3e0; color: #e65100; }
+.tag.regular { background: #e8f5e9; color: #2e7d32; }
+
+/* === 登录 / 注册居中页 === */
+.auth-body { min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding: 24px; background: linear-gradient(135deg,#1565c0,#42a5f5); }
+.auth-card { width: 380px; max-width: 100%; padding: 28px 30px; }
+.auth-card h2 { text-align: center; color: #0d47a1; font-size: 22px; margin-bottom: 8px; }
+.auth-card h3 { text-align: center; color: #455a64; font-weight: 500; margin-bottom: 20px; }
+/* 登录/注册按钮独占一行、与输入框同宽，不再挤在左下角 */
+.auth-card form .btn { display: block; width: 100%; margin-top: 22px; padding: 10px;
+    font-size: 15px; text-align: center; }
+.auth-foot { margin-top: 16px; text-align: center; font-size: 14px; }
+.hint { color: #607d8b; font-size: 13px; margin-top: 10px; }
+
+.toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 12px; }
+/* 搜索框与按钮同一行对齐 */
+.toolbar form { display: flex; align-items: center; gap: 8px; }
+.toolbar form input[type="text"] { width: 240px; min-width: 0; }
+.toolbar .btn { white-space: nowrap; }
